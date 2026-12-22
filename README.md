@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>6,574</strong> links &nbsp; · &nbsp; <strong>38</strong> collections &nbsp; · &nbsp; <strong>13 Dec 2026</strong>
+  <strong>6,575</strong> links &nbsp; · &nbsp; <strong>38</strong> collections &nbsp; · &nbsp; <strong>13 Dec 2026</strong>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 | 🧩 **[Controls](#compare-components)** | [Buttons](#buttons-and-actions) · [Forms](#forms-and-inputs) · [Date and time](#dates-and-time) · [Navigation](#menus-and-navigation) · [Overlays](#overlays-and-disclosure) | `1,121` |
 | 📊 **[Content](#tables-and-collections)** | [Tables and lists](#tables-and-collections) · [Feedback](#status-and-feedback) · [Layouts](#layout-and-pages) · [Chat and AI](#chat-and-ai) · [Utilities](#content-and-utilities) | `737` |
 | 💻 **[Web](#web-libraries)** | [React](#react) · [Vue](#vue) · [Angular](#angular) · [Svelte](#svelte) · [Solid](#solid) · [Web Components](#web-components) · [Blazor](#blazor) · [JavaScript](#javascript) | `1,808` |
-| 🎨 **[Styling](#styling-and-graphics)** | [CSS frameworks](#css-frameworks) · [Tailwind CSS](#tailwind-css) · [Animation](#animation-libraries) · [Data visualization](#data-visualization) | `281` |
+| 🎨 **[Styling](#styling-and-graphics)** | [CSS frameworks](#css-frameworks) · [Tailwind CSS](#tailwind-css) · [Animation](#animation-libraries) · [Data visualization](#data-visualization) | `282` |
 | 📦 **[shadcn/ui](#community-projects-for-shadcn)** | [Projects and tools](#shadcn-ecosystem) · [Registries](#registry-directory) | `725` |
 | 📱 **[Mobile](#mobile-libraries)** | [React Native](#react-native) · [Flutter](#flutter) · [Jetpack Compose](#jetpack-compose) · [Swift and UIKit](#swift-and-uikit) | `393` |
 | 🔎 **[Design](#design-references-and-accessibility)** | [Design systems](#design-systems) · [Design tools](#design-resources) · [Accessibility](#accessibility) | `619` |
@@ -1533,13 +1533,13 @@ Check the supported framework version and peer dependencies before installing a 
 ### Animation libraries
 
 <details>
-<summary><strong>Motion engines, SVG and scroll effects</strong> &nbsp; <code>91</code></summary>
+<summary><strong>Motion engines, SVG and scroll effects</strong> &nbsp; <code>92</code></summary>
 
 | Topic | Resources |
 | :--- | :--- |
 | **Animate on scroll** | [AOS](https://github.com/michalsnik/aos) · [Atropos](https://github.com/nolimits4web/atropos) · [Laxxx](https://github.com/alexfoxy/laxxx) · [Motus](https://github.com/alexcambose/motus) · [Sal](https://github.com/mciastek/sal) · [ScrollMagic](https://github.com/janpaepke/ScrollMagic) · [ScrollOut](https://github.com/scroll-out/scroll-out) · [Scrollreveal](https://github.com/scrollreveal/scrollreveal) · [Wow](https://github.com/matthieua/WOW) |
 | **Animation engines** | [Animateplus](https://github.com/bendc/animateplus) · [Animatic](https://github.com/lvivski/animatic) · [Animo.js](https://github.com/ThrivingKings/animo.js) · [Between.js](https://github.com/sasha240100/between.js) · [Bezier easing](https://github.com/gre/bezier-easing) · [ES6-tween](https://github.com/tweenjs/es6-tween) · [Glsl easings](https://github.com/glslify/glsl-easings)<br><br>[Haiku Core](https://github.com/HaikuTeam/core) · [Just Animate](https://github.com/just-animate/just-animate) · [KUTE.js](https://github.com/thednp/kute.js) · [Popmotion](https://github.com/Popmotion/popmotion) · [TweenJS](https://github.com/CreateJS/TweenJS) · [Weeee.js](https://github.com/sfi0zy/weeee) |
-| **Canvas** | [canvas-confetti](https://github.com/catdad/canvas-confetti) · [Curtainsjs](https://github.com/martinlaxenaire/curtainsjs) · [EaselJS](https://github.com/CreateJS/EaselJS) · [Hover-effect](https://github.com/robin-dela/hover-effect) · [Konva](https://github.com/konvajs/konva) · [Matter.js](https://github.com/liabru/matter-js) · [Ocanvas](https://github.com/koggdal/ocanvas) · [Pts.js](https://github.com/williamngan/pts) · [Zdog](https://github.com/metafizzy/zdog) |
+| **Canvas** | [canvas-confetti](https://github.com/catdad/canvas-confetti) · [Curtainsjs](https://github.com/martinlaxenaire/curtainsjs) · [EaselJS](https://github.com/CreateJS/EaselJS) · [Hover-effect](https://github.com/robin-dela/hover-effect) · [Konva](https://github.com/konvajs/konva) · [Matter.js](https://github.com/liabru/matter-js) · [Ocanvas](https://github.com/koggdal/ocanvas) · [Pts.js](https://github.com/williamngan/pts) · [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) · [Zdog](https://github.com/metafizzy/zdog) |
 | **CSS** | [AnimXYZ](https://github.com/ingram-projects/animxyz) · [CSS Doodle](https://github.com/css-doodle/css-doodle) · [CSShake](https://github.com/elrumordelaluz/csshake) · [Hover.css](https://github.com/IanLunn/Hover) · [Magic](https://github.com/miniMAC/magic) · [Motion-ui](https://github.com/foundation/motion-ui) · [Whirl](https://github.com/jh3y/whirl) |
 | **CSS Animations** | [AniJS](https://anijs.github.io/) · [Animatopy](https://sarthology.github.io/Animatopy/) · [AniX](https://adajuly.github.io/AniX/) · [CSS Loaders & Spinners](https://cssloaders.github.io/) · [Hamburgers](https://jonsuh.com/hamburgers/) · [Infinite](https://tilomitra.github.io/infinite/) · [Magic Animations](https://www.minimamente.com/project/magic/) · [OBNOXIOUS.CSS](https://tholman.com/obnoxious/) · [pocoloco](https://pocoloco.io/) · [Tachyons-animate](https://github.com/anater/tachyons-animate) · [thoughtbot](https://thoughtbot.com/blog/transitions-and-transforms) |
 | **GUI tools** | [Animista](https://animista.net/) · [Cables](https://cables.gl/) · [Ceaser](https://matthewlein.com/tools/ceaser) · [CSS Animation Kit](https://angrytools.com/css/animation/) · [Cubic Bezier](https://cubic-bezier.com/) · [Easings.net](https://easings.net/) · [Keyframer](https://alexberg.in/keyframer/) · [Mantra](https://jeremyckahn.github.io/mantra/) · [Svgartista](https://svgartista.net/) |
@@ -2108,13 +2108,13 @@ Pair the [component patterns](#compare-components) with keyboard, focus order an
 
 | Directory entries | Links |
 | :--- | ---: |
-| Projects and resources | 3,636 |
+| Projects and resources | 3,637 |
 | Registry sites | 478 |
 | Component documentation | 1,828 |
 | Effects and examples | 498 |
 | Gallery categories | 104 |
 | Accessibility patterns | 30 |
-| **Total** | **6,574** |
+| **Total** | **6,575** |
 
 Component links came from publisher navigation and the React Bits sitemap. Registry entries came from the [shadcn directory](https://ui.shadcn.com/docs/directory). Some topic names have been shortened for comparison.
 
